@@ -1,0 +1,6 @@
+{
+  "name": "日常活动数据中心",
+  "description": "融合多日健康、睡眠、运动轨迹、双机屏幕与 Mac 效率分析的一体化个人活动数据管理平台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

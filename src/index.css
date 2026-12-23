@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: #F6F5F0;
+    color: #18181B;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: #F6F5F0;
+    color: #18181B;
+  }
+}
+
+/* Sunlit Morning Silk Atmospheric Backdrop (Gentler Streak / Apple Light Inspiration) */
+.bg-morning-silk {
+  background-color: #F6F5F0;
+  background-image:
+    radial-gradient(ellipse 68% 42% at 12% 0%, rgba(186, 230, 253, 0.42), transparent 62%),
+    radial-gradient(ellipse 58% 38% at 88% 2%, rgba(254, 215, 170, 0.36), transparent 60%),
+    radial-gradient(ellipse 50% 35% at 52% 18%, rgba(209, 250, 229, 0.28), transparent 68%);
+}
+
+/* Tactile Ceramic Squircle Surface */
+.ceramic-card {
+  background: rgba(255, 255, 255, 0.90);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow:
+    0 1px 2px rgba(24, 24, 27, 0.03),
+    0 14px 36px -14px rgba(24, 24, 27, 0.075),
+    0 0 0 1px rgba(24, 24, 27, 0.035);
+}
+
+/* Frosted Glass Inset Well */
+.glass-well {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  box-shadow:
+    0 4px 16px -6px rgba(24, 24, 27, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.font-display {
+  font-family: var(--font-sans);
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.font-num {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.035em;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth Apple-style Range Scrubber */
+input[type='range'].silk-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type='range'].silk-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  background: #E4E4E7;
+  border-radius: 999px;
+}
+
+input[type='range'].silk-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 18px;
+  width: 18px;
+  border-radius: 999px;
+  background: #18181B;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 8px rgba(24, 24, 27, 0.28);
+  margin-top: -6px;
+  transition: transform 0.14s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type='range'].silk-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

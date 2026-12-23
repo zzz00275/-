@@ -1,0 +1,616 @@
+{
+  "date": "2026-12-22",
+  "sanitized": true,
+  "summary": {
+    "fused_minutes": 661.5,
+    "fused_hours": 11.03,
+    "kc_minutes": 655.9,
+    "aw_minutes": 433.4,
+    "dedup_overlap_minutes": 427.8,
+    "aw_fill_minutes": 5.7,
+    "total_switches": 458,
+    "backlit_hours": 19.96,
+    "history_matched": 97,
+    "history_total": 104
+  },
+  "categories": [
+    {
+      "category": "AI 与开发",
+      "minutes": 261.9
+    },
+    {
+      "category": "浏览器与信息",
+      "minutes": 257.6
+    },
+    {
+      "category": "其他",
+      "minutes": 127.1
+    },
+    {
+      "category": "工具与系统",
+      "minutes": 14.8
+    },
+    {
+      "category": "跨端投屏协同",
+      "minutes": 0.0
+    }
+  ],
+  "apps": [
+    {
+      "app": "AI 协同工作台",
+      "category": "AI 与开发",
+      "fused_minutes": 217.2,
+      "kc_minutes": 217.2,
+      "aw_fill_minutes": 0.0,
+      "switches": 130,
+      "share_pct": 32.8
+    },
+    {
+      "app": "副浏览器 (Browser B)",
+      "category": "浏览器与信息",
+      "fused_minutes": 176.9,
+      "kc_minutes": 175.4,
+      "aw_fill_minutes": 1.5,
+      "switches": 71,
+      "share_pct": 26.7
+    },
+    {
+      "app": "com.google.GeminiMacOS",
+      "category": "其他",
+      "fused_minutes": 122.6,
+      "kc_minutes": 122.6,
+      "aw_fill_minutes": 0.0,
+      "switches": 85,
+      "share_pct": 18.5
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "category": "浏览器与信息",
+      "fused_minutes": 77.4,
+      "kc_minutes": 76.7,
+      "aw_fill_minutes": 0.7,
+      "switches": 76,
+      "share_pct": 11.7
+    },
+    {
+      "app": "自动化助手",
+      "category": "AI 与开发",
+      "fused_minutes": 44.1,
+      "kc_minutes": 43.7,
+      "aw_fill_minutes": 0.4,
+      "switches": 39,
+      "share_pct": 6.7
+    },
+    {
+      "app": "访达",
+      "category": "工具与系统",
+      "fused_minutes": 13.8,
+      "kc_minutes": 13.7,
+      "aw_fill_minutes": 0.0,
+      "switches": 20,
+      "share_pct": 2.1
+    },
+    {
+      "app": "Obsidian",
+      "category": "浏览器与信息",
+      "fused_minutes": 3.3,
+      "kc_minutes": 3.3,
+      "aw_fill_minutes": 0.0,
+      "switches": 8,
+      "share_pct": 0.5
+    },
+    {
+      "app": "Orca",
+      "category": "其他",
+      "fused_minutes": 2.4,
+      "kc_minutes": 0.0,
+      "aw_fill_minutes": 2.4,
+      "switches": 0,
+      "share_pct": 0.4
+    },
+    {
+      "app": "com.apple.QuickTimePlayerX",
+      "category": "其他",
+      "fused_minutes": 1.5,
+      "kc_minutes": 1.5,
+      "aw_fill_minutes": 0.0,
+      "switches": 6,
+      "share_pct": 0.2
+    },
+    {
+      "app": "Luoyun",
+      "category": "工具与系统",
+      "fused_minutes": 1.0,
+      "kc_minutes": 1.0,
+      "aw_fill_minutes": 0.0,
+      "switches": 9,
+      "share_pct": 0.2
+    },
+    {
+      "app": "AI 编辑器",
+      "category": "AI 与开发",
+      "fused_minutes": 0.6,
+      "kc_minutes": 0.6,
+      "aw_fill_minutes": 0.0,
+      "switches": 9,
+      "share_pct": 0.1
+    },
+    {
+      "app": "UserNotificationCenter",
+      "category": "其他",
+      "fused_minutes": 0.6,
+      "kc_minutes": 0.0,
+      "aw_fill_minutes": 0.6,
+      "switches": 0,
+      "share_pct": 0.1
+    },
+    {
+      "app": "终端",
+      "category": "AI 与开发",
+      "fused_minutes": 0.1,
+      "kc_minutes": 0.1,
+      "aw_fill_minutes": 0.0,
+      "switches": 2,
+      "share_pct": 0.0
+    }
+  ],
+  "browser_subscenes": [
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "X (Twitter)",
+      "minutes": 54.9
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "抖音精选网页版",
+      "minutes": 30.1
+    },
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "抖音",
+      "minutes": 20.4
+    },
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "多发多复盘雷达",
+      "minutes": 10.8
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "Google Gemini 对话",
+      "minutes": 9.3
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "Google AI Studio",
+      "minutes": 8.5
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "量化与金融工具",
+      "minutes": 5.1
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "GitHub / Obsidian 技术",
+      "minutes": 3.2
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "自建内容 / 看板项目",
+      "minutes": 2.5
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "浏览器内部 / 临时文件",
+      "minutes": 2.2
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "资讯热榜",
+      "minutes": 0.7
+    },
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "GitHub / 技术",
+      "minutes": 0.5
+    },
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "量化与金融工具",
+      "minutes": 0.5
+    },
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "浏览器内部 / 临时文件",
+      "minutes": 0.3
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "其他网页",
+      "minutes": 0.3
+    }
+  ],
+  "browser_titles": [
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "X (Twitter)",
+      "title": "X (Twitter) 示例页面 #01",
+      "domain": "x.com",
+      "url": "https://x.com/sample-page",
+      "profile": "浏览器主账号 A",
+      "span": "08:56–20:34",
+      "minutes": 32.8
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "抖音精选网页版",
+      "title": "抖音精选网页版 示例页面 #02",
+      "domain": "www.douyin.com",
+      "url": "https://www.douyin.com/sample-page",
+      "profile": "主账号 A",
+      "span": "12:08–12:47",
+      "minutes": 17.7
+    },
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "抖音",
+      "title": "抖音 示例页面 #03",
+      "domain": "www.douyin.com",
+      "url": "https://www.douyin.com/sample-page",
+      "profile": "浏览器主账号 A",
+      "span": "19:05–20:00",
+      "minutes": 16.8
+    },
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "多发多复盘雷达",
+      "title": "多发多复盘雷达 示例页面 #04",
+      "domain": "ashareradar.com",
+      "url": "https://ashareradar.com/sample-page",
+      "profile": "浏览器主账号 A",
+      "span": "08:55–18:44",
+      "minutes": 10.8
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "Google Gemini 对话",
+      "title": "Google Gemini 对话 示例页面 #05",
+      "domain": "notebook.google.com",
+      "url": "https://notebook.google.com/sample-page",
+      "profile": "工作号 C",
+      "span": "08:58–09:27",
+      "minutes": 9.0
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "Google AI Studio",
+      "title": "Google AI Studio 示例页面 #06",
+      "domain": "aistudio.google.com",
+      "url": "https://aistudio.google.com/sample-page",
+      "profile": "主账号 A",
+      "span": "08:08–13:51",
+      "minutes": 8.5
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "抖音精选网页版",
+      "title": "抖音精选网页版 示例页面 #07",
+      "domain": "www.douyin.com",
+      "url": "https://www.douyin.com/sample-page",
+      "profile": "主账号 A",
+      "span": "12:09–12:18",
+      "minutes": 6.6
+    },
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "X (Twitter)",
+      "title": "X (Twitter) 示例页面 #08",
+      "domain": "x.com",
+      "url": "https://x.com/sample-page",
+      "profile": "浏览器主账号 A",
+      "span": "16:15–20:33",
+      "minutes": 5.6
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "抖音精选网页版",
+      "title": "抖音精选网页版 示例页面 #09",
+      "domain": "www.douyin.com",
+      "url": "https://www.douyin.com/sample-page",
+      "profile": "主账号 A",
+      "span": "12:18–12:23",
+      "minutes": 4.9
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "量化与金融工具",
+      "title": "量化与金融工具 示例页面 #10",
+      "domain": "localhost:xxxx",
+      "url": "https://localhost:xxxx/sample-page",
+      "profile": "备用号 B",
+      "span": "10:39–14:08",
+      "minutes": 2.5
+    },
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "抖音",
+      "title": "抖音 示例页面 #11",
+      "domain": "www.douyin.com",
+      "url": "https://www.douyin.com/sample-page",
+      "profile": "浏览器主账号 A",
+      "span": "19:04–19:43",
+      "minutes": 2.5
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "GitHub / Obsidian 技术",
+      "title": "GitHub / Obsidian 技术 示例页面 #12",
+      "domain": "github.com",
+      "url": "https://github.com/sample-page",
+      "profile": "工作号 C",
+      "span": "09:17–12:32",
+      "minutes": 2.2
+    },
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "X (Twitter)",
+      "title": "X (Twitter) 示例页面 #13",
+      "domain": "x.com",
+      "url": "https://x.com/sample-page",
+      "profile": "浏览器主账号 A",
+      "span": "18:42–18:44",
+      "minutes": 2.2
+    },
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "X (Twitter)",
+      "title": "X (Twitter) 示例页面 #14",
+      "domain": "x.com",
+      "url": "https://x.com/sample-page",
+      "profile": "浏览器主账号 A",
+      "span": "16:20–17:11",
+      "minutes": 1.8
+    },
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "X (Twitter)",
+      "title": "X (Twitter) 示例页面 #15",
+      "domain": "x.com",
+      "url": "https://x.com/sample-page",
+      "profile": "浏览器主账号 A",
+      "span": "08:56–16:15",
+      "minutes": 1.8
+    },
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "X (Twitter)",
+      "title": "X (Twitter) 示例页面 #16",
+      "domain": "x.com",
+      "url": "https://x.com/sample-page",
+      "profile": "浏览器主账号 A",
+      "span": "16:18–16:19",
+      "minutes": 1.6
+    },
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "X (Twitter)",
+      "title": "X (Twitter) 示例页面 #17",
+      "domain": "x.com",
+      "url": "https://x.com/sample-page",
+      "profile": "浏览器主账号 A",
+      "span": "18:37–18:38",
+      "minutes": 1.3
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "量化与金融工具",
+      "title": "量化与金融工具 示例页面 #18",
+      "domain": "localhost:xxxx",
+      "url": "https://localhost:xxxx/sample-page",
+      "profile": "工作号 C",
+      "span": "10:25–10:33",
+      "minutes": 1.2
+    },
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "X (Twitter)",
+      "title": "X (Twitter) 示例页面 #19",
+      "domain": "x.com",
+      "url": "https://x.com/sample-page",
+      "profile": "浏览器主账号 A",
+      "span": "18:40–18:41",
+      "minutes": 1.1
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "浏览器内部 / 临时文件",
+      "title": "浏览器内部 / 临时文件 示例页面 #20",
+      "domain": null,
+      "url": null,
+      "profile": null,
+      "span": "08:54–14:08",
+      "minutes": 1.0
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "量化与金融工具",
+      "title": "量化与金融工具 示例页面 #21",
+      "domain": "localhost:xxxx",
+      "url": "https://localhost:xxxx/sample-page",
+      "profile": "备用号 B",
+      "span": "13:57–14:08",
+      "minutes": 0.9
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "自建内容 / 看板项目",
+      "title": "自建内容 / 看板项目 示例页面 #22",
+      "domain": "localhost:xxxx",
+      "url": "https://localhost:xxxx/sample-page",
+      "profile": "备用号 B",
+      "span": "11:39–12:07",
+      "minutes": 0.9
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "浏览器内部 / 临时文件",
+      "title": "浏览器内部 / 临时文件 示例页面 #23",
+      "domain": "raw.githubusercontent.com",
+      "url": "https://raw.githubusercontent.com/sample-page",
+      "profile": "备用号 B",
+      "span": "16:12–16:15",
+      "minutes": 0.8
+    },
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "抖音",
+      "title": "抖音 示例页面 #24",
+      "domain": "www.douyin.com",
+      "url": "https://www.douyin.com/sample-page",
+      "profile": "浏览器主账号 A",
+      "span": "19:04–19:43",
+      "minutes": 0.7
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "资讯热榜",
+      "title": "资讯热榜 示例页面 #25",
+      "domain": "top.open2hub.com",
+      "url": "https://top.open2hub.com/sample-page",
+      "profile": "备用号 B",
+      "span": "10:57–12:07",
+      "minutes": 0.6
+    },
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "X (Twitter)",
+      "title": "X (Twitter) 示例页面 #26",
+      "domain": "x.com",
+      "url": "https://x.com/sample-page",
+      "profile": "浏览器主账号 A",
+      "span": "18:51–18:58",
+      "minutes": 0.6
+    },
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "X (Twitter)",
+      "title": "X (Twitter) 示例页面 #27",
+      "domain": "x.com",
+      "url": "https://x.com/sample-page",
+      "profile": "浏览器主账号 A",
+      "span": "19:19",
+      "minutes": 0.4
+    },
+    {
+      "app": "主浏览器 (Browser A)",
+      "subscene": "GitHub / Obsidian 技术",
+      "title": "GitHub / Obsidian 技术 示例页面 #28",
+      "domain": "github.com",
+      "url": "https://github.com/sample-page",
+      "profile": "工作号 C",
+      "span": "09:17–10:51",
+      "minutes": 0.4
+    },
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "量化与金融工具",
+      "title": "量化与金融工具 示例页面 #29",
+      "domain": "localhost:xxxx",
+      "url": "https://localhost:xxxx/sample-page",
+      "profile": "浏览器主账号 A",
+      "span": "14:04–18:44",
+      "minutes": 0.4
+    },
+    {
+      "app": "副浏览器 (Browser B)",
+      "subscene": "X (Twitter)",
+      "title": "X (Twitter) 示例页面 #30",
+      "domain": "x.com",
+      "url": "https://x.com/sample-page",
+      "profile": "浏览器主账号 A",
+      "span": "09:26–16:15",
+      "minutes": 0.4
+    }
+  ],
+  "hourly": {
+    "fused": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      25.4,
+      60.5,
+      60.8,
+      58.7,
+      60.2,
+      38.3,
+      35.6,
+      47.9,
+      56.7,
+      61.4,
+      61.9,
+      58.8,
+      35.3,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "kc": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      25.3,
+      59.7,
+      60.8,
+      58.2,
+      60.2,
+      38.3,
+      35.6,
+      47.9,
+      56.7,
+      61.4,
+      59.6,
+      56.8,
+      35.3,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "aw": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      20.4,
+      56.4,
+      57.4,
+      55.6,
+      47.7,
+      9.4,
+      22.5,
+      26.5,
+      31.0,
+      11.9,
+      33.4,
+      45.9,
+      15.4,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "meta": {
+    "sanitized": true,
+    "date_range": [
+      "2026-12-18",
+      "2026-12-22"
+    ],
+    "note": "连续 5 天脱敏样例数据，保留真实字段结构与缺失态（如部分日期安卓/Mac/GPS 缺口）。"
+  },
+  "days": [
+    {
+      "date": "2026-12-18",
+      "sleep": {
+        "total_hours": 7.23,
+        "deep_minutes": 40,
+        "core_minutes": 275,
+        "rem_minutes": 119,
+        "window": "23:58–07:24"
+      },
+      "activity": {
+        "steps": 6951,
+        "active_kcal": 0,
+        "exercise_minutes": 0,
+        "stand_hours": null,
+        "heart_rate_avg": null,
+        "heart_rate_max": null,
+        "water_ml": null
+      },
+      "motion_minutes": {
+        "walking": 157,
+        "cycling": 0,
+        "automotive": 5
+      },
+      "screen_minutes": {
+        "iphone": 367.7,
+        "android": 0.4,
+        "mac": null
+      },
+      "data_status": {
+        "health": "ok",
+        "iphone": "ok",
+        "android": "ok",
+        "mac": "missing",
+        "gps_route": "missing"
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "sleep": {
+        "total_hours": 7.61,
+        "deep_minutes": 62,
+        "core_minutes": 270,
+        "rem_minutes": 125,
+        "window": "01:17–08:54"
+      },
+      "activity": {
+        "steps": 223,
+        "active_kcal": 0,
+        "exercise_minutes": 0,
+        "stand_hours": 13,
+        "heart_rate_avg": null,
+        "heart_rate_max": null,
+        "water_ml": null
+      },
+      "motion_minutes": {
+        "walking": 2,
+        "cycling": 0,
+        "automotive": 0
+      },
+      "screen_minutes": {
+        "iphone": 369.8,
+        "android": 369.1,
+        "mac": null
+      },
+      "data_status": {
+        "health": "ok",
+        "iphone": "ok",
+        "android": "ok",
+        "mac": "missing",
+        "gps_route": "missing"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "sleep": {
+        "total_hours": 7.05,
+        "deep_minutes": 37,
+        "core_minutes": 278,
+        "rem_minutes": 108,
+        "window": "00:12–07:15"
+      },
+      "activity": {
+        "steps": 9568,
+        "active_kcal": 171,
+        "exercise_minutes": 0,
+        "stand_hours": 12,
+        "heart_rate_avg": 89.3,
+        "heart_rate_max": 116,
+        "water_ml": null
+      },
+      "motion_minutes": {
+        "walking": 90,
+        "cycling": 0,
+        "automotive": 0
+      },
+      "screen_minutes": {
+        "iphone": 172.7,
+        "android": null,
+        "mac": null
+      },
+      "data_status": {
+        "health": "ok",
+        "iphone": "ok",
+        "android": "missing",
+        "mac": "missing",
+        "gps_route": "missing"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "sleep": {
+        "total_hours": 7.73,
+        "deep_minutes": 73,
+        "core_minutes": 242,
+        "rem_minutes": 149,
+        "window": "23:34–07:20"
+      },
+      "activity": {
+        "steps": 6511,
+        "active_kcal": 282,
+        "exercise_minutes": 2,
+        "stand_hours": 16,
+        "heart_rate_avg": 58.5,
+        "heart_rate_max": 73,
+        "water_ml": null
+      },
+      "motion_minutes": {
+        "walking": 62,
+        "cycling": 1,
+        "automotive": 5
+      },
+      "screen_minutes": {
+        "iphone": 379.7,
+        "android": null,
+        "mac": null
+      },
+      "data_status": {
+        "health": "ok",
+        "iphone": "ok",
+        "android": "missing",
+        "mac": "missing",
+        "gps_route": "missing"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "sleep": {
+        "total_hours": 5.67,
+        "deep_minutes": 42,
+        "core_minutes": 219,
+        "rem_minutes": 79,
+        "window": "01:12–06:59"
+      },
+      "activity": {
+        "steps": 2171,
+        "active_kcal": 66,
+        "exercise_minutes": 1,
+        "stand_hours": 2,
+        "heart_rate_avg": 52.7,
+        "heart_rate_max": 95,
+        "water_ml": null
+      },
+      "motion_minutes": {
+        "walking": 18,
+        "cycling": 0,
+        "automotive": 0
+      },
+      "screen_minutes": {
+        "iphone": 310.3,
+        "android": 120.2,
+        "mac": 661.5
+      },
+      "data_status": {
+        "health": "ok",
+        "iphone": "ok",
+        "android": "ok",
+        "mac": "ok",
+        "gps_route": "missing"
+      }
+    }
+  ]
+}

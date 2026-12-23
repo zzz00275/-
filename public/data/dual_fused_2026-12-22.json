@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-22",
+  "sanitized": true,
+  "summary": {
+    "wall_total_minutes": 423.9,
+    "iphone_minutes": 310.3,
+    "iphone_events": 341,
+    "android_minutes": 120.2,
+    "android_events": 157,
+    "android_unlocks": 21,
+    "steps": 2171,
+    "active_kcal": 66,
+    "sleep_hours": 5.67,
+    "sleep_window": "01:12–06:59",
+    "naps_detected": 0,
+    "workouts_count": 0
+  },
+  "iphone_top_apps": [
+    {
+      "app": "短视频 App",
+      "category": "娱乐",
+      "minutes": 88.4
+    },
+    {
+      "app": "社交聊天 App",
+      "category": "社交",
+      "minutes": 62.1
+    },
+    {
+      "app": "AI 助手 App",
+      "category": "效率",
+      "minutes": 44.5
+    },
+    {
+      "app": "浏览器",
+      "category": "信息",
+      "minutes": 38.2
+    },
+    {
+      "app": "音乐 / 播客",
+      "category": "娱乐",
+      "minutes": 29.0
+    },
+    {
+      "app": "其他应用",
+      "category": "其他",
+      "minutes": 48.1
+    }
+  ],
+  "android_top_apps": [
+    {
+      "app": "短视频 App",
+      "category": "娱乐",
+      "minutes": 26.4
+    },
+    {
+      "app": "手游 App",
+      "category": "游戏",
+      "minutes": 22.4
+    },
+    {
+      "app": "AI 助手 A",
+      "category": "效率",
+      "minutes": 18.7
+    },
+    {
+      "app": "工具采集 App",
+      "category": "工具",
+      "minutes": 9.8
+    },
+    {
+      "app": "浏览器",
+      "category": "信息",
+      "minutes": 4.3
+    },
+    {
+      "app": "系统 / 其他",
+      "category": "其他",
+      "minutes": 38.6
+    }
+  ],
+  "correlations": {
+    "late_night_screen_minutes": 46.5,
+    "sedentary_screen_overlap_minutes": 132.0,
+    "avg_hr_during_phone_use": 61.2,
+    "nap_inference": {
+      "detected": false,
+      "reason": "当日午间 11:00–18:00 无连续静置/睡眠分段"
+    }
+  },
+  "hourly_screen": {
+    "iphone": [
+      8,
+      2,
+      0,
+      0,
+      0,
+      0,
+      4,
+      15,
+      22,
+      18,
+      12,
+      24,
+      30,
+      14,
+      11,
+      16,
+      20,
+      26,
+      22,
+      19,
+      18,
+      14,
+      10,
+      5
+    ],
+    "android": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      6,
+      4,
+      5,
+      14,
+      18,
+      8,
+      3,
+      4,
+      5,
+      8,
+      12,
+      11,
+      9,
+      6,
+      5,
+      0
+    ]
+  }
+}
